@@ -1,0 +1,9 @@
+[package]
+name = "icp-code-cards"
+version = "1.0.0"
+
+[dependencies]
+core = "2.7.1"
+
+[toolchain]
+moc = "2.2.6"
